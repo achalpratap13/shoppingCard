@@ -1,0 +1,136 @@
+{
+  "nodes": [
+    {
+      "id": "1760088444236",
+      "type": "trigger",
+      "data": {
+        "label": "form Submit"
+      },
+      "position": {
+        "x": -1.2765641165619854,
+        "y": 158.65184085362543
+      },
+      "width": 106,
+      "height": 42,
+      "selected": true,
+      "dragging": false
+    },
+    {
+      "id": "1760088456223",
+      "type": "action",
+      "data": {
+        "label": "send e-mail"
+      },
+      "position": {
+        "x": 245.13372361954333,
+        "y": 159.125072825543
+      },
+      "width": 100,
+      "height": 42
+    },
+    {
+      "id": "1760088600319",
+      "type": "condition",
+      "data": {
+        "label": "if e-mail verified"
+      },
+      "position": {
+        "x": 481.16903446377836,
+        "y": 159.1497143515025
+      },
+      "width": 132,
+      "height": 42
+    },
+    {
+      "id": "1760088652959",
+      "type": "trigger",
+      "data": {
+        "label": "true"
+      },
+      "position": {
+        "x": 719.8543689345962,
+        "y": 61.0082377173631
+      },
+      "width": 46,
+      "height": 42
+    },
+    {
+      "id": "1760088700886",
+      "type": "trigger",
+      "data": {
+        "label": "false"
+      },
+      "position": {
+        "x": 721.3721230249155,
+        "y": 237.44313938619246
+      },
+      "width": 50,
+      "height": 42
+    },
+    {
+      "id": "1760088728050",
+      "type": "action",
+      "data": {
+        "label": "add to database"
+      },
+      "position": {
+        "x": 988.6734099076639,
+        "y": 120.85038350752417
+      },
+      "width": 132,
+      "height": 42,
+      "dragging": false
+    },
+    {
+      "id": "1760088769877",
+      "type": "action",
+      "data": {
+        "label": "show error"
+      },
+      "position": {
+        "x": 988.9122131752479,
+        "y": 193.99316375252099
+      },
+      "width": 93,
+      "height": 42
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-1760088467295",
+      "source": "1760088444236",
+      "target": "1760088456223",
+      "type": "smoothstep"
+    },
+    {
+      "id": "edge-1760088609965",
+      "source": "1760088456223",
+      "target": "1760088600319",
+      "type": "smoothstep"
+    },
+    {
+      "id": "edge-1760088698291",
+      "source": "1760088600319",
+      "target": "1760088652959",
+      "type": "smoothstep"
+    },
+    {
+      "id": "edge-1760088710554",
+      "source": "1760088600319",
+      "target": "1760088700886",
+      "type": "smoothstep"
+    },
+    {
+      "id": "edge-1760088745652",
+      "source": "1760088652959",
+      "target": "1760088728050",
+      "type": "smoothstep"
+    },
+    {
+      "id": "edge-1760088787154",
+      "source": "1760088700886",
+      "target": "1760088769877",
+      "type": "smoothstep"
+    }
+  ]
+}
